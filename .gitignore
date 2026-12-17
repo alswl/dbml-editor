@@ -35,3 +35,11 @@ tests/e2e/**/*.mp4
 .cache/ms-playwright/
 specs
 .cursor/
+
+# Private planning and agent instructions live in ../my-specs.
+/specs
+/.specify
+/AGENTS.md
+/CLAUDE.md
+/.claude/settings.local.json
+/.agents/skills/speckit-*
